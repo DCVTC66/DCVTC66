@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-page="aeroport">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -143,20 +143,25 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="menu-langue.css?v=1" />
+  <script src="langue.js?v=1"></script>
 </head>
 
 <body>
 
-  <nav class="nav">
-    <div class="container nav-inner">
-      <ul>
-        <li><a href="/">Accueil</a></li>
-        <li class="hide-m"><a href="/#reservation">Réservation</a></li>
-        <li><a href="/#services">Services</a></li>
-        <li><a href="aeroport-perpignan.html">Aéroport</a></li>
-        <li><a href="gare-perpignan.html">Gare</a></li>
-        <li><a href="/#contact">Contact</a></li>
+  <nav class="nav" id="site-nav">
+    <div class="container nav-wrap">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="/" data-i18n="s010">Accueil</a></li>
+        <li><a href="/#reservation" data-i18n="s011">Réservation</a></li>
+        <li class="has-sub"><div class="row"><a href="/#services" data-i18n="s012">Services</a><button type="button" class="sub-toggle" aria-label="+" aria-expanded="false">▾</button></div><ul class="sub"><li><a href="aeroport-perpignan.html" data-i18n="s001">Aéroports</a></li><li><a href="gare-perpignan.html" data-i18n="s002">Gares</a></li><li><a href="/#services" data-i18n="s003">Professionnel</a></li><li><a href="/#services" data-i18n="s004">Mise à disposition</a></li></ul></li>
+        <li class="d-only"><a href="aeroport-perpignan.html" data-i18n="s013">Aéroport</a></li>
+        <li class="d-only"><a href="gare-perpignan.html" data-i18n="s014">Gare</a></li>
+        <li class="has-sub"><div class="row"><a href="/#destinations" data-i18n="s015">Destinations</a><button type="button" class="sub-toggle" aria-label="+" aria-expanded="false">▾</button></div><ul class="sub"><li><a href="/#destinations" data-i18n="s005">Aéroport de Barcelone-El Prat</a></li><li><a href="/#destinations" data-i18n="s006">Aéroport de Gérone</a></li><li><a href="/#destinations" data-i18n="s007">Aéroport de Montpellier</a></li><li><a href="/#destinations" data-i18n="s008">Andorre-la-Vieille</a></li><li><a href="/#destinations" data-i18n="s009">Gare de Narbonne</a></li></ul></li>
+        <li><a href="/#contact" data-i18n="s016">Contact</a></li>
       </ul>
+      <div class="lang" id="lang-switch"></div>
+      <button type="button" class="burger" id="burger" aria-label="Menu" data-i18n-aria="s017" aria-expanded="false" aria-controls="nav-links">☰</button>
     </div>
   </nav>
 
@@ -166,13 +171,13 @@
         <div class="branding">
           <div class="hero-bg" aria-hidden="true"><img src="fond1.webp" alt=""></div>
           <img src="LOGO DCVTC66.png" alt="Logo DCVTC66" class="logo">
-          <h1 class="site-title">VTC Aéroport Perpignan-Rivesaltes</h1>
-          <p class="site-subtitle">Transfert privé 7j/7 depuis Perpignan, la côte et toutes les Pyrénées-Orientales. Tarif annoncé avant la course.</p>
+          <h1 class="site-title" data-i18n="s149">VTC Aéroport Perpignan-Rivesaltes</h1>
+          <p class="site-subtitle" data-i18n="s150">Transfert privé 7j/7 depuis Perpignan, la côte et toutes les Pyrénées-Orientales. Tarif annoncé avant la course.</p>
 
           <div class="hero-actions">
-            <a href="tel:+33663463716" class="btn-primary">📞 APPELER</a>
+            <a href="tel:+33663463716" class="btn-primary" data-i18n="s058">📞 APPELER</a>
             <a href="https://wa.me/33663463716" target="_blank" rel="noopener" class="btn-primary">💬 WHATSAPP</a>
-            <a href="/#reservation" class="btn-primary">📝 RÉSERVER</a>
+            <a href="/#reservation" class="btn-primary" data-i18n="s059">📝 RÉSERVER</a>
           </div>
         </div>
       </div>
@@ -182,13 +187,13 @@
   <section class="section section-alt">
     <div class="container">
       <div class="text-block">
-        <h2 class="section-title">Votre transfert vers l'aéroport, sans stress</h2>
-        <p>Vous partez ou arrivez à l'aéroport de Perpignan-Rivesaltes ? DCVTC66 vous prend en charge à l'heure convenue, à votre domicile, votre hôtel, votre camping ou votre lieu de travail.</p>
+        <h2 class="section-title" data-i18n="s151">Votre transfert vers l'aéroport, sans stress</h2>
+        <p data-i18n="s152">Vous partez ou arrivez à l'aéroport de Perpignan-Rivesaltes ? DCVTC66 vous prend en charge à l'heure convenue, à votre domicile, votre hôtel, votre camping ou votre lieu de travail.</p>
         <ul>
-          <li>Tarif annoncé avant la course, sans surprise</li>
-          <li>Chauffeur privé, véhicule confortable</li>
-          <li>Disponible 7j/7, sur réservation</li>
-          <li>Paiement par lien sécurisé, carte bancaire ou espèces à bord</li>
+          <li data-i18n="s120">Tarif annoncé avant la course, sans surprise</li>
+          <li data-i18n="s121">Chauffeur privé, véhicule confortable</li>
+          <li data-i18n="s122">Disponible 7j/7, sur réservation</li>
+          <li data-i18n="s123">Paiement par lien sécurisé, carte bancaire ou espèces à bord</li>
         </ul>
       </div>
     </div>
@@ -196,60 +201,60 @@
 
   <section class="section">
     <div class="container">
-      <h2 class="section-title" style="text-align:center;">Pourquoi choisir DCVTC66 pour l'aéroport</h2>
+      <h2 class="section-title" style="text-align:center;" data-i18n="s153">Pourquoi choisir DCVTC66 pour l'aéroport</h2>
       <div class="grid">
         <article class="card">
-          <h3>💰 Prix connu à l'avance</h3>
-          <p>Pas de compteur qui tourne : le tarif est annoncé avant la course et ne change pas en route.</p>
+          <h3 data-i18n="s125">💰 Prix connu à l'avance</h3>
+          <p data-i18n="s126">Pas de compteur qui tourne : le tarif est annoncé avant la course et ne change pas en route.</p>
         </article>
         <article class="card">
-          <h3>📲 Estimation en 1 clic</h3>
-          <p>Entrez votre adresse de départ : le prix s'affiche tout de suite, sans devoir appeler.</p>
+          <h3 data-i18n="s127">📲 Estimation en 1 clic</h3>
+          <p data-i18n="s154">Entrez votre adresse de départ : le prix s'affiche tout de suite, sans devoir appeler.</p>
         </article>
         <article class="card">
-          <h3>🕐 7j/7 sur réservation</h3>
-          <p>Votre chauffeur est réservé pour vous à l'heure choisie, en semaine comme le week-end.</p>
+          <h3 data-i18n="s155">🕐 7j/7 sur réservation</h3>
+          <p data-i18n="s156">Votre chauffeur est réservé pour vous à l'heure choisie, en semaine comme le week-end.</p>
         </article>
         <article class="card">
-          <h3>💳 Paiement au choix</h3>
-          <p>Lien sécurisé avant la course, carte bancaire ou espèces à bord.</p>
+          <h3 data-i18n="s157">💳 Paiement au choix</h3>
+          <p data-i18n="s158">Lien sécurisé avant la course, carte bancaire ou espèces à bord.</p>
         </article>
         <article class="card">
-          <h3>🧳 Jusqu'à 4 passagers</h3>
-          <p>Indiquez vos bagages, un siège enfant ou votre numéro de vol dans le formulaire pour que tout soit prévu.</p>
+          <h3 data-i18n="s129">🧳 Jusqu'à 4 passagers</h3>
+          <p data-i18n="s159">Indiquez vos bagages, un siège enfant ou votre numéro de vol dans le formulaire pour que tout soit prévu.</p>
         </article>
         <article class="card">
-          <h3>🔁 Aller-retour avantageux</h3>
-          <p>Vous réservez aussi le retour ? Vous bénéficiez de 10 % de réduction sur le trajet retour.</p>
+          <h3 data-i18n="s131">🔁 Aller-retour avantageux</h3>
+          <p data-i18n="s132">Vous réservez aussi le retour ? Vous bénéficiez de 10 % de réduction sur le trajet retour.</p>
         </article>
       </div>
-      <p class="text-block" style="text-align:center; margin-top:1.2rem;">Chauffeur basé à Perpignan, alternative simple au taxi dans toutes les Pyrénées-Orientales.</p>
+      <p class="text-block" style="text-align:center; margin-top:1.2rem;" data-i18n="s160">Chauffeur basé à Perpignan, alternative simple au taxi dans toutes les Pyrénées-Orientales.</p>
     </div>
   </section>
 
   <section class="section section-alt">
     <div class="container">
       <div class="text-block">
-        <h2 class="section-title">Tarif</h2>
-        <p>Le prix démarre <strong>à partir de 20 €</strong>, selon la distance de votre trajet. L'aller-retour bénéficie de <strong>10 % de réduction sur le retour</strong>.</p>
+        <h2 class="section-title" data-i18n="s161">Tarif</h2>
+        <p data-i18n="s162">Le prix démarre <strong>à partir de 20 €</strong>, selon la distance de votre trajet. L'aller-retour bénéficie de <strong>10 % de réduction sur le retour</strong>.</p>
         <div class="table-wrap">
           <table class="prix-table">
             <thead>
-              <tr><th>Trajet vers l'aéroport</th><th>Distance</th><th>Prix</th></tr>
+              <tr><th data-i18n="s163">Trajet vers l'aéroport</th><th data-i18n="s136">Distance</th><th data-i18n="s137">Prix</th></tr>
             </thead>
             <tbody>
-              <tr><td>Perpignan centre</td><td>7 km</td><td>20 €</td></tr>
-              <tr><td>Gare de Perpignan</td><td>7 km</td><td>20 €</td></tr>
-              <tr><td>Le Soler</td><td>13 km</td><td>environ 30 €</td></tr>
-              <tr><td>Canet-en-Roussillon</td><td>19 km</td><td>environ 40 €</td></tr>
-              <tr><td>Le Barcarès</td><td>21 km</td><td>environ 44 €</td></tr>
-              <tr><td>Argelès-sur-Mer</td><td>33 km</td><td>environ 64 €</td></tr>
+              <tr><td data-i18n="s138">Perpignan centre</td><td>7 km</td><td>20 €</td></tr>
+              <tr><td data-i18n="s164">Gare de Perpignan</td><td>7 km</td><td>20 €</td></tr>
+              <tr><td>Le Soler</td><td>13 km</td><td data-i18n="s165">environ 30 €</td></tr>
+              <tr><td>Canet-en-Roussillon</td><td>19 km</td><td data-i18n="s166">environ 40 €</td></tr>
+              <tr><td>Le Barcarès</td><td>21 km</td><td data-i18n="s167">environ 44 €</td></tr>
+              <tr><td>Argelès-sur-Mer</td><td>33 km</td><td data-i18n="s168">environ 64 €</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="note-prix">Prix indicatifs, selon la distance réelle de votre adresse. Pour le prix exact de votre trajet, utilisez l'estimation en 1 clic sur la page d'accueil.</p>
+        <p class="note-prix" data-i18n="s143">Prix indicatifs, selon la distance réelle de votre adresse. Pour le prix exact de votre trajet, utilisez l'estimation en 1 clic sur la page d'accueil.</p>
         <div class="cta-bottom">
-          <a href="/#reservation" class="btn-primary">💰 Estimer mon trajet</a>
+          <a href="/#reservation" class="btn-primary" data-i18n="s144">💰 Estimer mon trajet</a>
         </div>
       </div>
     </div>
@@ -258,9 +263,9 @@
   <section class="section">
     <div class="container">
       <div class="text-block">
-        <h2 class="section-title">Départs depuis toute la région</h2>
-        <p>Nous assurons les transferts vers l'aéroport depuis Perpignan, Canet-en-Roussillon, Saint-Estève, Cabestany, Argelès-sur-Mer, Saint-Cyprien, Le Barcarès, Rivesaltes, Saleilles, Le Soler et Toulouges.</p>
-        <p>Besoin d'un autre aéroport ? Nous allons aussi à Toulouse, Montpellier et Barcelone.</p>
+        <h2 class="section-title" data-i18n="s169">Départs depuis toute la région</h2>
+        <p data-i18n="s170">Nous assurons les transferts vers l'aéroport depuis Perpignan, Canet-en-Roussillon, Saint-Estève, Cabestany, Argelès-sur-Mer, Saint-Cyprien, Le Barcarès, Rivesaltes, Saleilles, Le Soler et Toulouges.</p>
+        <p data-i18n="s171">Besoin d'un autre aéroport ? Nous allons aussi à Toulouse, Montpellier et Barcelone.</p>
       </div>
     </div>
   </section>
@@ -268,22 +273,22 @@
   <section class="section section-alt">
     <div class="container">
       <div class="text-block faq">
-        <h2 class="section-title">Questions fréquentes</h2>
+        <h2 class="section-title" data-i18n="s055">Questions fréquentes</h2>
         <details>
-          <summary>Combien coûte un VTC vers l'aéroport de Perpignan-Rivesaltes ?</summary>
-          <p>Le tarif démarre à partir de 20 €, selon la distance. Il est annoncé avant la course et ne change pas en cours de route.</p>
+          <summary data-i18n="s172">Combien coûte un VTC vers l'aéroport de Perpignan-Rivesaltes ?</summary>
+          <p data-i18n="s146">Le tarif démarre à partir de 20 €, selon la distance. Il est annoncé avant la course et ne change pas en cours de route.</p>
         </details>
         <details>
-          <summary>Comment réserver mon transfert vers l'aéroport ?</summary>
-          <p>Appelez, écrivez sur WhatsApp ou remplissez le formulaire en ligne : vous recevez une estimation immédiate de votre trajet.</p>
+          <summary data-i18n="s173">Comment réserver mon transfert vers l'aéroport ?</summary>
+          <p data-i18n="s148">Appelez, écrivez sur WhatsApp ou remplissez le formulaire en ligne : vous recevez une estimation immédiate de votre trajet.</p>
         </details>
         <details>
-          <summary>Quels modes de paiement acceptez-vous ?</summary>
-          <p>Lien de paiement sécurisé, carte bancaire à bord ou espèces à bord.</p>
+          <summary data-i18n="s051">Quels modes de paiement acceptez-vous ?</summary>
+          <p data-i18n="s052">Lien de paiement sécurisé, carte bancaire à bord ou espèces à bord.</p>
         </details>
         <details>
-          <summary>Combien de passagers peuvent voyager, et puis-je ajouter des bagages ?</summary>
-          <p>Vous pouvez réserver pour 1 à 4 passagers. Précisez vos bagages, un éventuel siège enfant et votre numéro de vol dans le champ « Informations » du formulaire.</p>
+          <summary data-i18n="s174">Combien de passagers peuvent voyager, et puis-je ajouter des bagages ?</summary>
+          <p data-i18n="s175">Vous pouvez réserver pour 1 à 4 passagers. Précisez vos bagages, un éventuel siège enfant et votre numéro de vol dans le champ « Informations » du formulaire.</p>
         </details>
       </div>
     </div>
@@ -291,7 +296,7 @@
 
   <footer class="footer">
     <div class="container footer-legal">
-      <p>© <span id="year"></span> DCVTC66 — Tous droits réservés</p>
+      <p>© <span id="year"></span> DCVTC66 — <span data-i18n="s018">Tous droits réservés</span></p>
       <p class="footer-links">
         <a href="mentions-legales.html">Mentions légales</a> ·
         <a href="politique-confidentialite.html">Politique de confidentialité</a> ·
@@ -301,9 +306,9 @@
   </footer>
 
   <div class="call-bar">
-    <a href="tel:+33663463716">📞 Appeler</a>
+    <a href="tel:+33663463716" data-i18n="s104">📞 Appeler</a>
     <a href="https://wa.me/33663463716" target="_blank" rel="noopener">💬 WhatsApp</a>
-    <a href="/#reservation">📝 Réserver</a>
+    <a href="/#reservation" data-i18n="s105">📝 Réserver</a>
   </div>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
