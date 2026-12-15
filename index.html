@@ -377,6 +377,22 @@
 #reservation .section-title { color: #d4af37 !important; }
 #reservation-form { background: rgba(15,17,25,.55) !important; border: 1px solid rgba(212,175,55,.6) !important; backdrop-filter: blur(6px); }
 #reservation-form input, #reservation-form select, #reservation-form textarea { background: rgba(28,31,42,.9) !important; color: #fff !important; border: 1px solid #444 !important; }
+/* ===== AJOUT : PRIX (BADGE + EXEMPLES) ===== */
+.prix-badge { display:inline-block; margin:.2rem auto .4rem; padding:.45rem 1.1rem; border-radius:999px; background:rgba(212,175,55,.15); border:1px solid #d4af37; color:#f5d77a; font-weight:700; font-size:1rem; letter-spacing:.03em; text-shadow:0 1px 3px rgba(0,0,0,.8); }
+.prix-badge strong { color:#fde047; font-size:1.15rem; }
+.tarifs-exemples { padding:2rem 0 .5rem; text-align:center; }
+.tarifs-exemples h2 { color:#d4af37; margin:0 0 .3rem; }
+.tarifs-exemples .intro { margin:0 0 1.2rem; opacity:.85; }
+.tarifs-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; max-width:1000px; margin:0 auto; }
+.tarif-card { background:rgba(255,255,255,.04); border:1px solid rgba(212,175,55,.45); border-radius:16px; padding:1.1rem .8rem; }
+.tarif-card .trajet { font-size:.9rem; font-weight:600; line-height:1.35; }
+.tarif-card .prix { font-size:1.7rem; font-weight:800; color:#fde047; margin:.4rem 0 .1rem; }
+.tarif-card .km { font-size:.75rem; opacity:.7; }
+.tarifs-note { font-size:.8rem; opacity:.75; margin:1rem auto 0; max-width:700px; }
+@media (max-width:768px){ .tarifs-grid { grid-template-columns:1fr 1fr; gap:.6rem; } .tarif-card .prix { font-size:1.4rem; } .prix-badge { font-size:.9rem; } }
+/* ===== AJOUT : BOUTON ESTIMER EN DORÉ ===== */
+.actions-compact .btn-estimate { background:transparent !important; color:#fde047 !important; border:2px solid #d4af37 !important; cursor:pointer; }
+.actions-compact .btn-estimate:hover { background:rgba(212,175,55,.15) !important; }
   </style>
 </head>
 
@@ -406,6 +422,7 @@
           <img src="LOGO DCVTC66.png" alt="Logo DCVTC66" class="logo">
           <h1 class="site-title">DCVTC66</h1>
           <p class="site-subtitle">CHAUFFEUR VTC PRIVÉ À PERPIGNAN • TARIFS TRANSPARENTS<span class="sub-extra"><br>ALTERNATIVE AU TAXI DANS TOUTES LES PYRÉNÉES-ORIENTALES (66)</span></p>
+          <p class="prix-badge">💰 Courses à partir de <strong>20 €</strong></p>
 
           <div class="hero-actions">
             <a href="tel:+33663463716" class="btn-primary">📞 APPELER</a>
@@ -437,6 +454,21 @@
     </div>
   </header>
   
+  <!-- AJOUT : SECTION EXEMPLES DE TARIFS -->
+  <section id="tarifs" class="tarifs-exemples">
+    <div class="container">
+      <h2>Exemples de tarifs</h2>
+      <p class="intro">Prix connu à l'avance, sans surprise au compteur.</p>
+      <div class="tarifs-grid">
+        <div class="tarif-card"><div class="trajet">Perpignan centre<br>→ Gare de Perpignan</div><div class="prix">20 €</div><div class="km">jusqu'à 7 km</div></div>
+        <div class="tarif-card"><div class="trajet">Perpignan centre<br>→ Aéroport Perpignan</div><div class="prix">≈ 20 €</div><div class="km">environ 7 km</div></div>
+        <div class="tarif-card"><div class="trajet">Canet-en-Roussillon<br>→ Perpignan</div><div class="prix">≈ 30 €</div><div class="km">environ 13 km</div></div>
+        <div class="tarif-card"><div class="trajet">Argelès-sur-Mer<br>→ Perpignan</div><div class="prix">≈ 50 €</div><div class="km">environ 25 km</div></div>
+      </div>
+      <p class="tarifs-note">Prix indicatifs : utilisez l'estimateur ci-dessous pour votre trajet exact. Le prix est toujours confirmé avant la course.</p>
+    </div>
+  </section>
+
   <section id="reservation" class="section section-alt">
     <video class="fond-video" autoplay muted loop playsinline preload="metadata" poster="fond-reservation-jour.jpg" aria-hidden="true">
   <source src="fond-reservation-jour (2).mp4" type="video/mp4">
