@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-page="index">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -394,19 +394,81 @@
 .actions-compact .btn-estimate { background:transparent !important; color:#fde047 !important; border:2px solid #d4af37 !important; cursor:pointer; }
 .actions-compact .btn-estimate:hover { background:rgba(212,175,55,.15) !important; }
   </style>
+  <link rel="stylesheet" href="menu-langue.css?v=1" />
+  <script src="langue.js?v=1"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quelle est la différence entre un VTC et un taxi à Perpignan ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un VTC (voiture de transport avec chauffeur) se réserve à l'avance : vous connaissez le prix avant de partir et il n'y a pas de compteur qui tourne. Un taxi peut aussi être hélé dans la rue ou pris à une station, et sa course est facturée au compteur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Le tarif est-il vraiment fixe et sans surprise ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Le prix démarre à partir de 20 € (7 premiers km), puis 1,70 € par km supplémentaire. Il est annoncé et confirmé avant la course et ne change pas en cours de route."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels types de trajets assurez-vous ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Transferts vers les aéroports et les gares, déplacements professionnels, soirées et événements, mise à disposition avec chauffeur à l'heure ou à la journée, et trajets longue distance dans les Pyrénées-Orientales et au-delà."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment réserver votre chauffeur ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Remplissez le formulaire en ligne pour recevoir une estimation immédiate, ou contactez-nous par téléphone ou WhatsApp. Votre demande est ensuite confirmée par DCVTC66."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quels modes de paiement acceptez-vous ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Lien de paiement sécurisé, carte bancaire à bord ou espèces à bord."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien de passagers peuvent voyager ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jusqu'à 4 passagers. Pensez à indiquer vos bagages, un éventuel siège enfant ou votre numéro de vol dans le champ « Informations » du formulaire."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
-  <nav class="nav">
-    <div class="container nav-inner">
-<ul>
-  <li><a href="#reservation">Réservation</a></li>
-  <li><a href="#services">Services</a></li>
-  <li><a href="aeroport-perpignan.html">Aéroport</a></li>
-  <li><a href="gare-perpignan.html">Gare</a></li>
-  <li><a href="#contact">Contact</a></li>
-</ul>
+  <nav class="nav" id="site-nav">
+    <div class="container nav-wrap">
+      <ul class="nav-links" id="nav-links">
+        <li class="m-only"><a href="/" data-i18n="s010">Accueil</a></li>
+        <li><a href="/#reservation" data-i18n="s011">Réservation</a></li>
+        <li class="has-sub"><div class="row"><a href="/#services" data-i18n="s012">Services</a><button type="button" class="sub-toggle" aria-label="+" aria-expanded="false">▾</button></div><ul class="sub"><li><a href="aeroport-perpignan.html" data-i18n="s001">Aéroports</a></li><li><a href="gare-perpignan.html" data-i18n="s002">Gares</a></li><li><a href="/#services" data-i18n="s003">Professionnel</a></li><li><a href="/#services" data-i18n="s004">Mise à disposition</a></li></ul></li>
+        <li class="d-only"><a href="aeroport-perpignan.html" data-i18n="s013">Aéroport</a></li>
+        <li class="d-only"><a href="gare-perpignan.html" data-i18n="s014">Gare</a></li>
+        <li class="has-sub"><div class="row"><a href="/#destinations" data-i18n="s015">Destinations</a><button type="button" class="sub-toggle" aria-label="+" aria-expanded="false">▾</button></div><ul class="sub"><li><a href="/#destinations" data-i18n="s005">Aéroport de Barcelone-El Prat</a></li><li><a href="/#destinations" data-i18n="s006">Aéroport de Gérone</a></li><li><a href="/#destinations" data-i18n="s007">Aéroport de Montpellier</a></li><li><a href="/#destinations" data-i18n="s008">Andorre-la-Vieille</a></li><li><a href="/#destinations" data-i18n="s009">Gare de Narbonne</a></li></ul></li>
+        <li><a href="/#contact" data-i18n="s016">Contact</a></li>
+      </ul>
+      <div class="lang" id="lang-switch"></div>
+      <button type="button" class="burger" id="burger" aria-label="Menu" data-i18n-aria="s017" aria-expanded="false" aria-controls="nav-links">☰</button>
     </div>
   </nav>
 
@@ -421,33 +483,33 @@
 </div>
           <img src="LOGO DCVTC66.png" alt="Logo DCVTC66" class="logo">
           <h1 class="site-title">DCVTC66</h1>
-          <p class="site-subtitle">CHAUFFEUR VTC PRIVÉ À PERPIGNAN • TARIFS TRANSPARENTS<span class="sub-extra"><br>ALTERNATIVE AU TAXI DANS TOUTES LES PYRÉNÉES-ORIENTALES (66)</span></p>
-          <p class="prix-badge">💰 Courses à partir de <strong>20 €</strong></p>
+          <p class="site-subtitle"><span data-i18n="s019">CHAUFFEUR VTC PRIVÉ À PERPIGNAN • TARIFS TRANSPARENTS</span><span class="sub-extra" data-i18n="s056"><br>ALTERNATIVE AU TAXI DANS TOUTES LES PYRÉNÉES-ORIENTALES (66)</span></p>
+          <p class="prix-badge" data-i18n="s057">💰 Courses à partir de <strong>20 €</strong></p>
 
           <div class="hero-actions">
-            <a href="tel:+33663463716" class="btn-primary">📞 APPELER</a>
+            <a href="tel:+33663463716" class="btn-primary" data-i18n="s058">📞 APPELER</a>
             <a href="https://wa.me/33663463716" target="_blank" class="btn-primary">💬 WHATSAPP</a>
-            <a href="#reservation" class="btn-primary">📝 RÉSERVER</a>
+            <a href="#reservation" class="btn-primary" data-i18n="s059">📝 RÉSERVER</a>
           </div>
 
           <div class="hero-fast-estimate">
             <div class="hero-fast-fields">
-              <input type="text" id="fast-depart" placeholder="📍 Adresse de départ" autocomplete="off">
-              <input type="text" id="fast-arrivee" placeholder="🏁 Adresse d'arrivée" autocomplete="off">
+              <input type="text" id="fast-depart" placeholder="📍 Adresse de départ" data-i18n-ph="s032" autocomplete="off">
+              <input type="text" id="fast-arrivee" placeholder="🏁 Adresse d'arrivée" data-i18n-ph="s033" autocomplete="off">
             </div>
-            <button type="button" id="btn-locate" class="btn-locate">📍 Utiliser ma position</button>
+            <button type="button" id="btn-locate" class="btn-locate" data-i18n="s060">📍 Utiliser ma position</button>
             <div id="locate-msg" class="locate-msg" aria-live="polite"></div>
-            <button type="button" id="btn-fast-calc" class="btn-fast-calc">💰 Estimer mon trajet en 1 clic</button>
+            <button type="button" id="btn-fast-calc" class="btn-fast-calc" data-i18n="s061">💰 Estimer mon trajet en 1 clic</button>
           </div>
 
-          <button id="btn-install" class="btn-primary" style="display:none;">
+          <button id="btn-install" class="btn-primary" style="display:none;" data-i18n="s062">
             📲 Installer l'application
           </button>
 
           <div class="hero-badges">
-            <span>✔ 7j/7</span>
-            <span>✔ Ponctuel</span>
-            <span>✔ Confort</span>
+            <span data-i18n="s020">✔ 7j/7</span>
+            <span data-i18n="s063">✔ Ponctuel</span>
+            <span data-i18n="s064">✔ Confort</span>
           </div>
         </div>
       </div>
@@ -457,15 +519,15 @@
   <!-- AJOUT : SECTION EXEMPLES DE TARIFS -->
   <section id="tarifs" class="tarifs-exemples">
     <div class="container">
-      <h2>Exemples de tarifs</h2>
-      <p class="intro">Prix connu à l'avance, sans surprise au compteur.</p>
+      <h2 data-i18n="s065">Exemples de tarifs</h2>
+      <p class="intro" data-i18n="s066">Prix connu à l'avance, sans surprise au compteur.</p>
       <div class="tarifs-grid">
-        <div class="tarif-card"><div class="trajet">Perpignan centre<br>→ Gare de Perpignan</div><div class="prix">20 €</div><div class="km">jusqu'à 7 km</div></div>
-        <div class="tarif-card"><div class="trajet">Perpignan centre<br>→ Aéroport Perpignan</div><div class="prix">≈ 20 €</div><div class="km">environ 7 km</div></div>
-        <div class="tarif-card"><div class="trajet">Canet-en-Roussillon<br>→ Perpignan</div><div class="prix">≈ 30 €</div><div class="km">environ 13 km</div></div>
-        <div class="tarif-card"><div class="trajet">Argelès-sur-Mer<br>→ Perpignan</div><div class="prix">≈ 50 €</div><div class="km">environ 25 km</div></div>
+        <div class="tarif-card"><div class="trajet" data-i18n="s067">Perpignan centre<br>→ Gare de Perpignan</div><div class="prix">20 €</div><div class="km" data-i18n="s068">jusqu'à 7 km</div></div>
+        <div class="tarif-card"><div class="trajet" data-i18n="s069">Perpignan centre<br>→ Aéroport Perpignan</div><div class="prix">≈ 20 €</div><div class="km" data-i18n="s070">environ 7 km</div></div>
+        <div class="tarif-card"><div class="trajet">Canet-en-Roussillon<br>→ Perpignan</div><div class="prix">≈ 30 €</div><div class="km" data-i18n="s071">environ 13 km</div></div>
+        <div class="tarif-card"><div class="trajet">Argelès-sur-Mer<br>→ Perpignan</div><div class="prix">≈ 50 €</div><div class="km" data-i18n="s072">environ 25 km</div></div>
       </div>
-      <p class="tarifs-note">Prix indicatifs : utilisez l'estimateur ci-dessous pour votre trajet exact. Le prix est toujours confirmé avant la course.</p>
+      <p class="tarifs-note" data-i18n="s073">Prix indicatifs : utilisez l'estimateur ci-dessous pour votre trajet exact. Le prix est toujours confirmé avant la course.</p>
     </div>
   </section>
 
@@ -474,65 +536,65 @@
   <source src="fond-reservation-jour (2).mp4" type="video/mp4">
 </video>
     <div class="container">
-      <h2 class="section-title">Réservation</h2>
-      <p style="text-align:center; margin-top:0; margin-bottom:1.5rem;">Obtenez une estimation immédiate de votre trajet et envoyez votre demande en un clic.</p>
+      <h2 class="section-title" data-i18n="s011">Réservation</h2>
+      <p style="text-align:center; margin-top:0; margin-bottom:1.5rem;" data-i18n="s074">Obtenez une estimation immédiate de votre trajet et envoyez votre demande en un clic.</p>
 
       <form id="reservation-form" class="form form-compact">
         <div class="row">
-          <label>Nom
-            <input type="text" name="Nom" placeholder="Nom & prénom" required>
+          <label><span data-i18n="s021">Nom</span>
+            <input type="text" name="Nom" placeholder="Nom & prénom" data-i18n-ph="s034" required>
           </label>
 
-          <label>Téléphone
+          <label><span data-i18n="s022">Téléphone</span>
             <input type="tel" name="Téléphone" placeholder="06…" required>
           </label>
         </div>
 
-        <label>Type de prestation
+        <label><span data-i18n="s023">Type de prestation</span>
           <select name="Trajet" id="trajet-type">
-            <option value="simple">Aller simple</option>
-            <option value="aller-retour">Aller-Retour (réduction 10% sur le retour)</option>
-            <option value="mise-a-disposition">Mise à disposition (chauffeur dédié)</option>
+            <option value="simple" data-i18n="s075">Aller simple</option>
+            <option value="aller-retour" data-i18n="s076">Aller-Retour (réduction 10% sur le retour)</option>
+            <option value="mise-a-disposition" data-i18n="s077">Mise à disposition (chauffeur dédié)</option>
           </select>
         </label>
 
-        <label>Départ
-          <input type="text" name="Départ" placeholder="Adresse de prise en charge" required>
+        <label><span data-i18n="s024">Départ</span>
+          <input type="text" name="Départ" placeholder="Adresse de prise en charge" data-i18n-ph="s035" required>
         </label>
 
         <!-- CHAMP ARRIVÉE -->
         <div id="container-arrivee">
-          <label>Arrivée
-            <input type="text" name="Arrivee" id="input-arrivee" placeholder="Adresse de destination" required>
+          <label><span data-i18n="s025">Arrivée</span>
+            <input type="text" name="Arrivee" id="input-arrivee" placeholder="Adresse de destination" data-i18n-ph="s036" required>
           </label>
         </div>
 
         <!-- CHAMP DURÉE (Mise à disposition) -->
         <div id="container-mad" style="display: none;">
-          <label>Durée souhaitée
+          <label><span data-i18n="s026">Durée souhaitée</span>
             <select name="DureeMAD" id="duree-mad">
-              <option value="1h">1 Heure (25 km inclus)</option>
-              <option value="2h">2 Heures (50 km inclus)</option>
-              <option value="3h">3 Heures (75 km inclus)</option>
-              <option value="4h (demi-journée)">4 Heures / Demi-journée (100 km inclus)</option>
-              <option value="8h (journée)">8 Heures / Journée (200 km inclus)</option>
+              <option value="1h" data-i18n="s078">1 Heure (25 km inclus)</option>
+              <option value="2h" data-i18n="s079">2 Heures (50 km inclus)</option>
+              <option value="3h" data-i18n="s080">3 Heures (75 km inclus)</option>
+              <option value="4h (demi-journée)" data-i18n="s081">4 Heures / Demi-journée (100 km inclus)</option>
+              <option value="8h (journée)" data-i18n="s082">8 Heures / Journée (200 km inclus)</option>
             </select>
           </label>
         </div>
 
-        <label>Date & heure aller
+        <label><span data-i18n="s027">Date & heure aller</span>
           <input type="datetime-local" name="DateHeureAller" id="date-aller" required>
         </label>
 
         <div id="dates-retour-container" class="dates-retour-container">
-          <label>Date & heure retour
+          <label><span data-i18n="s028">Date & heure retour</span>
             <input type="datetime-local" name="DateHeureRetour" id="date-retour">
           </label>
         </div>
 
-        <label>Nombre de passagers
+        <label><span data-i18n="s029">Nombre de passagers</span>
           <select name="Passagers" required>
-            <option value="" disabled selected>Sélectionner</option>
+            <option value="" disabled selected data-i18n="s083">Sélectionner</option>
             <option value="1">1</option>
             <option value="2">2</option>
             <option value="3">3</option>
@@ -540,25 +602,25 @@
           </select>
         </label>
 
-        <label>Mode de paiement
+        <label><span data-i18n="s030">Mode de paiement</span>
           <select name="Paiement" required>
-            <option value="" disabled selected>Sélectionner</option>
-            <option value="Lien sécurisé (CB)">Lien sécurisé (CB)</option>
-            <option value="CB à bord">CB à bord</option>
-            <option value="Espèces à bord">Espèces à bord</option>
+            <option value="" disabled selected data-i18n="s083">Sélectionner</option>
+            <option value="Lien sécurisé (CB)" data-i18n="s084">Lien sécurisé (CB)</option>
+            <option value="CB à bord" data-i18n="s085">CB à bord</option>
+            <option value="Espèces à bord" data-i18n="s086">Espèces à bord</option>
           </select>
         </label>
 
         <details class="opt">
-          <summary>+ Options</summary>
-          <label>Informations
-            <textarea name="Message" rows="2" placeholder="Bagages, siège enfant, n° de vol…"></textarea>
+          <summary data-i18n="s087">+ Options</summary>
+          <label><span data-i18n="s031">Informations</span>
+            <textarea name="Message" rows="2" placeholder="Bagages, siège enfant, n° de vol…" data-i18n-ph="s037"></textarea>
           </label>
         </details>
 
         <div class="actions-compact">
-          <button type="button" id="btn-tarif" class="btn-estimate">Estimer</button>
-          <button type="submit" class="btn-primary">📄 Envoyer ma demande</button>
+          <button type="button" id="btn-tarif" class="btn-estimate" data-i18n="s088">Estimer</button>
+          <button type="submit" class="btn-primary" data-i18n="s089">📄 Envoyer ma demande</button>
         </div>
 
         <div id="erreur-tarif" class="error-compact" style="display:none;"></div>
@@ -576,33 +638,48 @@
 
   <section id="services" class="section">
     <div class="container">
-      <h2 class="section-title">Nos services</h2>
-      <p class="section-intro" style="margin-bottom:1.5rem;">Transferts, gares, aéroports, déplacements pro et mise à disposition.</p>
+      <h2 class="section-title" data-i18n="s090">Nos services</h2>
+      <p class="section-intro" style="margin-bottom:1.5rem;" data-i18n="s091">Transferts, gares, aéroports, déplacements pro et mise à disposition.</p>
       <div class="grid">
         <article class="card">
-          <h3>✈️ <a href="aeroport-perpignan.html">Aéroports</a></h3>
-          <p>Perpignan, Toulouse, Montpellier, Barcelone…</p>
+          <h3>✈️ <a href="aeroport-perpignan.html" data-i18n="s001">Aéroports</a></h3>
+          <p data-i18n="s092">Perpignan, Toulouse, Montpellier, Barcelone…</p>
         </article>
         <article class="card">
-          <h3>🚉 <a href="gare-perpignan.html">Gares</a></h3>
-          <p>Perpignan, Narbonne et alentours.</p>
+          <h3>🚉 <a href="gare-perpignan.html" data-i18n="s002">Gares</a></h3>
+          <p data-i18n="s093">Perpignan, Narbonne et alentours.</p>
         </article>
         <article class="card">
-          <h3>💼 Professionnel</h3>
-          <p>RDV, séminaires, déplacements business.</p>
+          <h3 data-i18n="s094">💼 Professionnel</h3>
+          <p data-i18n="s095">RDV, séminaires, déplacements business.</p>
         </article>
         <article class="card">
-          <h3>🎉 Mise à disposition</h3>
-          <p>Événements, mariages, soirées & mise à disposition à la journée.</p>
+          <h3 data-i18n="s096">🎉 Mise à disposition</h3>
+          <p data-i18n="s097">Événements, mariages, soirées & mise à disposition à la journée.</p>
         </article>
       </div>
     </div>
   </section>
   <!-- SECTION : AVIS CLIENTS -->
+  <section id="destinations" class="section">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;" data-i18n="s040">Destinations populaires</h2>
+      <p class="section-intro" style="text-align:center;" data-i18n="s041">Trajets longue distance au départ de Perpignan. Prix indicatifs « dès », confirmés avant la course.</p>
+      <div class="dest-list">
+        <button type="button" class="dest-item" data-dest="Aéroport de Barcelone-El Prat, Espagne"><span class="dest-name">Perpignan → <span data-i18n="s005">Aéroport de Barcelone-El Prat</span></span><span class="dest-meta">2 h 10 · 204 km</span><span class="dest-prix"><span data-i18n="s039">Dès</span> 355 €</span></button>
+        <button type="button" class="dest-item" data-dest="Aéroport de Gérone-Costa Brava, Espagne"><span class="dest-name">Perpignan → <span data-i18n="s006">Aéroport de Gérone</span></span><span class="dest-meta">1 h 10 · 105 km</span><span class="dest-prix"><span data-i18n="s039">Dès</span> 190 €</span></button>
+        <button type="button" class="dest-item" data-dest="Aéroport de Montpellier-Méditerranée, France"><span class="dest-name">Perpignan → <span data-i18n="s007">Aéroport de Montpellier</span></span><span class="dest-meta">1 h 40 · 160 km</span><span class="dest-prix"><span data-i18n="s039">Dès</span> 280 €</span></button>
+        <button type="button" class="dest-item" data-dest="Andorre-la-Vieille, Andorre"><span class="dest-name">Perpignan → <span data-i18n="s008">Andorre-la-Vieille</span></span><span class="dest-meta">2 h 45 · 170 km</span><span class="dest-prix"><span data-i18n="s039">Dès</span> 300 €</span></button>
+        <button type="button" class="dest-item" data-dest="Gare de Narbonne, France"><span class="dest-name">Perpignan → <span data-i18n="s009">Gare de Narbonne</span></span><span class="dest-meta">55 min · 67 km</span><span class="dest-prix"><span data-i18n="s039">Dès</span> 120 €</span></button>
+      </div>
+      <p class="dest-hint" data-i18n="s042">Touchez un trajet pour préparer votre réservation.</p>
+    </div>
+  </section>
+
   <section id="avis" class="section">
     <div class="container">
-      <h2 class="section-title">Avis clients</h2>
-      <p class="section-intro">Ce que disent nos clients sur Google.</p>
+      <h2 class="section-title" data-i18n="s098">Avis clients</h2>
+      <p class="section-intro" data-i18n="s099">Ce que disent nos clients sur Google.</p>
       <div class="grid">
         <article class="card">
           <h3>⭐⭐⭐⭐⭐</h3>
@@ -635,15 +712,15 @@
           <p style="margin-top:.5rem;"><strong>— Enzo, avis Google</strong></p>
         </article>
       </div>
-         <p style="text-align:center; margin-top:1.2rem;"><a class="btn-primary" href="https://g.page/r/Cdy5_OGsPrB5EAE" target="_blank" rel="noopener">⭐ Voir tous nos avis sur Google</a></p>
+         <p style="text-align:center; margin-top:1.2rem;"><a class="btn-primary" href="https://g.page/r/Cdy5_OGsPrB5EAE" target="_blank" rel="noopener" data-i18n="s100">⭐ Voir tous nos avis sur Google</a></p>
     </div>
   </section>
   <!-- SECTION : ZONES D'INTERVENTION -->
   <section class="zones-intervention-dark">
     <div class="container">
       <h2>PYRÉNÉES-ORIENTALES</h2>
-      <h3>Une prise en charge proche de chez vous</h3>
-      <p>DCVTC66 intervient à Perpignan et dans les communes environnantes, sur réservation.</p>
+      <h3 data-i18n="s101">Une prise en charge proche de chez vous</h3>
+      <p data-i18n="s102">DCVTC66 intervient à Perpignan et dans les communes environnantes, sur réservation.</p>
 
       <div class="villes-container-dark">
         <span class="ville-tag-dark">Perpignan</span>
@@ -662,9 +739,23 @@
     </div>
   </section>
 
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title" style="text-align:center;" data-i18n="s055">Questions fréquentes</h2>
+      <div class="faq-wrap faq">
+        <details><summary data-i18n="s043">Quelle est la différence entre un VTC et un taxi à Perpignan ?</summary><p data-i18n="s044">Un VTC (voiture de transport avec chauffeur) se réserve à l'avance : vous connaissez le prix avant de partir et il n'y a pas de compteur qui tourne. Un taxi peut aussi être hélé dans la rue ou pris à une station, et sa course est facturée au compteur.</p></details>
+        <details><summary data-i18n="s045">Le tarif est-il vraiment fixe et sans surprise ?</summary><p data-i18n="s046">Oui. Le prix démarre à partir de 20 € (7 premiers km), puis 1,70 € par km supplémentaire. Il est annoncé et confirmé avant la course et ne change pas en cours de route.</p></details>
+        <details><summary data-i18n="s047">Quels types de trajets assurez-vous ?</summary><p data-i18n="s048">Transferts vers les aéroports et les gares, déplacements professionnels, soirées et événements, mise à disposition avec chauffeur à l'heure ou à la journée, et trajets longue distance dans les Pyrénées-Orientales et au-delà.</p></details>
+        <details><summary data-i18n="s049">Comment réserver votre chauffeur ?</summary><p data-i18n="s050">Remplissez le formulaire en ligne pour recevoir une estimation immédiate, ou contactez-nous par téléphone ou WhatsApp. Votre demande est ensuite confirmée par DCVTC66.</p></details>
+        <details><summary data-i18n="s051">Quels modes de paiement acceptez-vous ?</summary><p data-i18n="s052">Lien de paiement sécurisé, carte bancaire à bord ou espèces à bord.</p></details>
+        <details><summary data-i18n="s053">Combien de passagers peuvent voyager ?</summary><p data-i18n="s054">Jusqu'à 4 passagers. Pensez à indiquer vos bagages, un éventuel siège enfant ou votre numéro de vol dans le champ « Informations » du formulaire.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section id="contact" class="section">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
+      <h2 class="section-title" data-i18n="s016">Contact</h2>
 
       <div class="contact-grid" style="margin-top:1rem;">
         <div>
@@ -673,7 +764,7 @@
         </div>
         <div>
           <p>📧 <a href="mailto:driveconfort66@gmail.com"><strong>driveconfort66@gmail.com</strong></a></p>
-          <p>📍 Perpignan — Déplacements dans les Pyrénées-Orientales et longue distance</p>
+          <p data-i18n="s103">📍 Perpignan — Déplacements dans les Pyrénées-Orientales et longue distance</p>
         </div>
       </div>
     </div>
@@ -681,7 +772,7 @@
 
   <footer class="footer">
     <div class="container footer-legal">
-      <p>© <span id="year"></span> DCVTC66 — Tous droits réservés</p>
+      <p>© <span id="year"></span> DCVTC66 — <span data-i18n="s018">Tous droits réservés</span></p>
       <p class="footer-links">
         <a href="mentions-legales.html">Mentions légales</a> ·
         <a href="politique-confidentialite.html">Politique de confidentialité</a> ·
@@ -690,36 +781,46 @@
     </div>
   </footer>
 <div class="call-bar">
-  <a href="tel:+33663463716">📞 Appeler</a>
+  <a href="tel:+33663463716" data-i18n="s104">📞 Appeler</a>
   <a href="https://wa.me/33663463716" target="_blank" rel="noopener">💬 WhatsApp</a>
-  <a href="/#reservation">📝 Réserver</a>
+  <a href="/#reservation" data-i18n="s105">📝 Réserver</a>
 </div>
 
   <!-- BON / DEMANDE DE RÉSERVATION -->
   <div id="bon-overlay" class="bon-overlay" style="display:none;">
     <div class="bon-card">
-      <div class="bon-head"><strong>DCVTC66</strong><span>Chauffeur VTC – Perpignan</span></div>
-      <h3>Demande de réservation</h3>
+      <div class="bon-head"><strong>DCVTC66</strong><span data-i18n="s106">Chauffeur VTC – Perpignan</span></div>
+      <h3 data-i18n="s107">Demande de réservation</h3>
       <p class="bon-num">N° <span id="bon-num"></span></p>
-      <p class="bon-date">Émise le <span id="bon-emis"></span></p>
+      <p class="bon-date"><span data-i18n="s038">Émise le</span> <span id="bon-emis"></span></p>
       <table class="bon-table" id="bon-table"></table>
-      <p class="bon-note">Demande à confirmer par DCVTC66. Le prix indiqué est une estimation, annoncé et validé avant la course.</p>
+      <p class="bon-note" data-i18n="s108">Demande à confirmer par DCVTC66. Le prix indiqué est une estimation, annoncé et validé avant la course.</p>
       <p class="bon-contact">📞 06 63 46 37 16 · www.dcvtc66.fr</p>
       <div class="bon-actions no-print">
-        <button type="button" id="bon-wa" class="b-main">💬 Envoyer par WhatsApp</button>
-        <button type="button" id="bon-sms" class="b-main">📩 Envoyer par SMS</button>
-        <button type="button" id="bon-pdf" class="b-main">⬇️ Télécharger en PDF</button>
-        <button type="button" id="bon-close" class="b-close">Fermer</button>
+        <button type="button" id="bon-wa" class="b-main" data-i18n="s109">💬 Envoyer par WhatsApp</button>
+        <button type="button" id="bon-sms" class="b-main" data-i18n="s110">📩 Envoyer par SMS</button>
+        <button type="button" id="bon-pdf" class="b-main" data-i18n="s111">⬇️ Télécharger en PDF</button>
+        <button type="button" id="bon-close" class="b-close" data-i18n="s112">Fermer</button>
       </div>
     </div>
   </div>
 
   <div id="tarif-flottant">
     <span class="icon">💰</span>
-    <span id="tarif-flottant-texte">Estimation en cours…</span>
+    <span id="tarif-flottant-texte" data-i18n="s113">Estimation en cours…</span>
   </div>
 
   <script>
+    function T(fr, vars) {
+      if (window.dcvtcT) return window.dcvtcT(fr, vars);
+      return String(fr).replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] !== undefined ? vars[k] : m; });
+    }
+    function optTxt(sel) { return (window.dcvtcLang && window.dcvtcLang() !== "fr" && sel.selectedIndex >= 0) ? sel.options[sel.selectedIndex].text : sel.value; }
+    function dureeAff(v) {
+      const s = document.getElementById("duree-mad");
+      return (window.dcvtcLang && window.dcvtcLang() !== "fr" && s && s.selectedIndex >= 0) ? s.options[s.selectedIndex].text.split(" (")[0] : v;
+    }
+
     document.getElementById("year").textContent = new Date().getFullYear();
 
     function formatDateHeureFR(value) { 
@@ -743,6 +844,10 @@
     }
 
     function formatMinutesToText(totalMinutes) {
+      if (window.dcvtcLang && window.dcvtcLang() !== "fr") {
+        const hh = Math.floor(totalMinutes / 60), mm = totalMinutes % 60;
+        return hh > 0 ? (hh + " h" + (mm > 0 ? " " + mm + " min" : "")) : (mm + " min");
+      }
       if (totalMinutes >= 60) {
         const h = Math.floor(totalMinutes / 60);
         const m = totalMinutes % 60;
@@ -859,7 +964,7 @@
     function dateBon(v) {
       if (!v) return "";
       const m = v.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
-      return m ? m[3] + "/" + m[2] + "/" + m[1] + " à " + m[4] : v;
+      return m ? T("{d} à {h}", { d: m[3] + "/" + m[2] + "/" + m[1], h: m[4] }) : v;
     }
 
     function ouvrirBon() {
@@ -867,31 +972,31 @@
       bonRef = genererReference();
       const type = trajetSelect.value;
       const lignes = [];
-      lignes.push(["Nom", form.Nom.value]);
-      lignes.push(["Téléphone", form["Téléphone"].value]);
+      lignes.push([T("Nom"), form.Nom.value]);
+      lignes.push([T("Téléphone"), form["Téléphone"].value]);
 
       if (type === "mise-a-disposition") {
         const duree = document.getElementById('duree-mad').value;
         const tarifsMAD = { "1h": "60 €", "2h": "130 €", "3h": "190 €", "4h (demi-journée)": "250 €", "8h (journée)": "480 €" };
-        lignes.push(["Prestation", "Mise à disposition (" + duree + ")"]);
-        lignes.push(["Départ", form["Départ"].value]);
-        lignes.push(["Date & heure début", dateBon(form["DateHeureAller"].value)]);
-        if (tarifsMAD[duree]) lignes.push(["Tarif", tarifsMAD[duree] + " (dépassement : 1,70 € par km sup.)"]);
+        lignes.push([T("Prestation"), T("Mise à disposition ({d})", { d: dureeAff(duree) })]);
+        lignes.push([T("Départ"), form["Départ"].value]);
+        lignes.push([T("Date & heure début"), dateBon(form["DateHeureAller"].value)]);
+        if (tarifsMAD[duree]) lignes.push([T("Tarif"), T("{p} (dépassement : 1,70 € par km sup.)", { p: tarifsMAD[duree] })]);
       } else {
-        lignes.push(["Prestation", type === "aller-retour" ? "Aller-Retour" : "Aller simple"]);
-        lignes.push(["Départ", form["Départ"].value]);
-        lignes.push(["Arrivée", inputArrivee ? inputArrivee.value : ""]);
-        lignes.push(["Date & heure aller", dateBon(form["DateHeureAller"].value)]);
+        lignes.push([T("Prestation"), type === "aller-retour" ? T("Aller-Retour") : T("Aller simple")]);
+        lignes.push([T("Départ"), form["Départ"].value]);
+        lignes.push([T("Arrivée"), inputArrivee ? inputArrivee.value : ""]);
+        lignes.push([T("Date & heure aller"), dateBon(form["DateHeureAller"].value)]);
         if (type === "aller-retour" && dateRetourInput.value) {
-          lignes.push(["Date & heure retour", dateBon(dateRetourInput.value)]);
+          lignes.push([T("Date & heure retour"), dateBon(dateRetourInput.value)]);
         }
         if (derniereEstimation && derniereEstimation.trajetType === type) {
-          lignes.push(["Prix estimé", derniereEstimation.tarif.toFixed(2).replace(".", ",") + " €"]);
+          lignes.push([T("Prix estimé"), derniereEstimation.tarif.toFixed(2).replace(".", ",") + " €"]);
         }
       }
-      lignes.push(["Passagers", form["Passagers"].value]);
-      lignes.push(["Paiement", form["Paiement"].value]);
-      if (form["Message"].value.trim()) lignes.push(["Informations", form["Message"].value.trim()]);
+      lignes.push([T("Passagers"), form["Passagers"].value]);
+      lignes.push([T("Paiement"), optTxt(form["Paiement"])]);
+      if (form["Message"].value.trim()) lignes.push([T("Informations"), form["Message"].value.trim()]);
 
       const table = document.getElementById('bon-table');
       table.innerHTML = "";
@@ -902,7 +1007,7 @@
         tr.appendChild(th); tr.appendChild(td); table.appendChild(tr);
       });
       document.getElementById('bon-num').textContent = bonRef;
-      document.getElementById('bon-emis').textContent = new Date().toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' });
+      document.getElementById('bon-emis').textContent = new Date().toLocaleString(window.dcvtcLocale ? window.dcvtcLocale() : 'fr-FR', { dateStyle: 'short', timeStyle: 'short' });
       bonOverlay.style.display = 'block';
       bonOverlay.scrollTop = 0;
     }
@@ -986,7 +1091,7 @@
           } else {
             const errDiv = document.getElementById("erreur-tarif");
             if (errDiv) {
-              errDiv.textContent = "Veuillez renseigner le départ et l'arrivée dans les champs rapides.";
+              errDiv.textContent = T("Veuillez renseigner le départ et l'arrivée dans les champs rapides.");
               errDiv.style.display = "block";
             }
           }
@@ -1001,7 +1106,7 @@
       if (!navigator.geolocation) { btn.style.display = 'none'; return; }
       const dire = t => { if (msg) msg.textContent = t || ''; };
       btn.addEventListener('click', () => {
-        dire('Localisation en cours…');
+        dire(T('Localisation en cours…'));
         btn.disabled = true;
         navigator.geolocation.getCurrentPosition(pos => {
           const ll = { lat: pos.coords.latitude, lng: pos.coords.longitude };
@@ -1009,16 +1114,16 @@
             btn.disabled = false;
             if (status === 'OK' && res && res[0]) {
               champs.forEach(c => { if (c) c.value = res[0].formatted_address; });
-              dire('Position trouvée, vérifiez l\'adresse.');
+              dire(T("Position trouvée, vérifiez l'adresse."));
             } else {
-              dire('Adresse introuvable, tapez-la à la main.');
+              dire(T('Adresse introuvable, tapez-la à la main.'));
             }
           });
         }, err => {
           btn.disabled = false;
           dire(err.code === 1
-            ? 'Localisation refusée : autorisez-la dans votre navigateur ou tapez l\'adresse.'
-            : 'Position indisponible, tapez l\'adresse.');
+            ? T("Localisation refusée : autorisez-la dans votre navigateur ou tapez l'adresse.")
+            : T("Position indisponible, tapez l'adresse."));
         }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
       });
     }
@@ -1045,34 +1150,34 @@
 
         if (dureeValeur === "1h") {
           tarifEstime = "60 €";
-          kmMax = "25 km inclus";
+          kmMax = T("{n} km inclus", { n: 25 });
         } else if (dureeValeur === "2h") {
           tarifEstime = "130 €";
-          kmMax = "50 km inclus";
+          kmMax = T("{n} km inclus", { n: 50 });
         } else if (dureeValeur === "3h") {
           tarifEstime = "190 €";
-          kmMax = "75 km inclus";
+          kmMax = T("{n} km inclus", { n: 75 });
         } else if (dureeValeur === "4h (demi-journée)") {
           tarifEstime = "250 €";
-          kmMax = "100 km inclus";
+          kmMax = T("{n} km inclus", { n: 100 });
         } else if (dureeValeur === "8h (journée)") {
           tarifEstime = "480 €";
-          kmMax = "200 km inclus";
+          kmMax = T("{n} km inclus", { n: 200 });
         } else {
-          tarifEstime = "Sur devis";
-          kmMax = "Sur-mesure";
+          tarifEstime = T("Sur devis");
+          kmMax = T("Sur-mesure");
         }
 
         const dureeTexte = dureeMADSelect ? dureeMADSelect.options[dureeMADSelect.selectedIndex].text : "";
 
         resDiv.style.display = "block";
-        resDiv.innerHTML = "<strong>Mise à disposition (" + dureeTexte + ")</strong><br>" +
-                           "Tarif estimé : <strong>" + tarifEstime + "</strong> (" + kmMax + ")<br>" +
-                           "<small>Dépassement kilométrique : +1,70 € par km supplémentaire</small><br>" +
-                           "<small>Cliquez sur « Envoyer ma demande » pour finaliser.</small>";
+        resDiv.innerHTML = "<strong>" + T("Mise à disposition ({d})", { d: dureeTexte }) + "</strong><br>" +
+                           T("Tarif estimé :") + " <strong>" + tarifEstime + "</strong> (" + kmMax + ")<br>" +
+                           "<small>" + T("Dépassement kilométrique : +1,70 € par km supplémentaire") + "</small><br>" +
+                           "<small>" + T("Cliquez sur « Envoyer ma demande » pour finaliser.") + "</small>";
 
         if (flottant && flottantTexte) {
-          flottantTexte.textContent = "MAD " + dureeTexte + " : " + tarifEstime + " (" + kmMax + " • +1,70 €/km sup)";
+          flottantTexte.textContent = T("MAD {d} : {t} ({k} • +1,70 €/km sup)", { d: dureeTexte, t: tarifEstime, k: kmMax });
           flottant.style.setProperty('display', 'flex', 'important');
         }
 
@@ -1085,13 +1190,13 @@
       const arrivee = inputArrivee ? inputArrivee.value.trim() : "";
 
       if (!depart || !arrivee) {
-        errDiv.textContent = "Veuillez renseigner le départ et l'arrivée.";
+        errDiv.textContent = T("Veuillez renseigner le départ et l'arrivée.");
         errDiv.style.display = "block";
         return;
       }
 
       resDiv.style.display = "block";
-      resDiv.innerHTML = "Calcul en cours…";
+      resDiv.innerHTML = T("Calcul en cours…");
 
       document.getElementById('reservation').scrollIntoView({ behavior: 'smooth', block: 'start' });
 
@@ -1105,7 +1210,7 @@
         (response, status) => {
           if (status !== "OK") {
             resDiv.style.display = "none";
-            errDiv.textContent = "Erreur Google Maps : " + status;
+            errDiv.textContent = T("Erreur Google Maps : {s}", { s: status });
             errDiv.style.display = "block";
             return;
           }
@@ -1113,7 +1218,7 @@
           const element = response.rows[0].elements[0];
           if (element.status !== "OK") {
             resDiv.style.display = "none";
-            errDiv.textContent = "Adresse introuvable. Vérifiez l'orthographe.";
+            errDiv.textContent = T("Adresse introuvable. Vérifiez l'orthographe.");
             errDiv.style.display = "block";
             return;
           }
@@ -1153,14 +1258,14 @@
 
           let affichage = "";
           if (trajectoryType === "aller-retour") {
-            affichage = "Distance totale (A/R) : <strong>" + distanceTotale + " km</strong><br>" +
-                        "Durée totale (A/R) : <strong>" + dureeTotale + "</strong><br>" +
-                        "Estimation Aller-Retour : <strong>" + tarifFinal.toFixed(2).replace(".", ",") + " €</strong><br>" +
-                        "<small>(réduction de 10% sur le trajet retour)</small>";
+            affichage = T("Distance totale (A/R) :") + " <strong>" + distanceTotale + " km</strong><br>" +
+                        T("Durée totale (A/R) :") + " <strong>" + dureeTotale + "</strong><br>" +
+                        T("Estimation Aller-Retour :") + " <strong>" + tarifFinal.toFixed(2).replace(".", ",") + " €</strong><br>" +
+                        "<small>" + T("(réduction de 10% sur le trajet retour)") + "</small>";
           } else {
-            affichage = "Distance : <strong>" + distanceKm + " km</strong><br>" +
-                        "Durée : <strong>" + dureeTexte + "</strong><br>" +
-                        "Estimation Aller simple : <strong>" + tarifFinal.toFixed(2).replace(".", ",") + " €</strong>";
+            affichage = T("Distance :") + " <strong>" + distanceKm + " km</strong><br>" +
+                        T("Durée :") + " <strong>" + dureeTexte + "</strong><br>" +
+                        T("Estimation Aller simple :") + " <strong>" + tarifFinal.toFixed(2).replace(".", ",") + " €</strong>";
           }
 
           resDiv.style.display = "block";
@@ -1168,9 +1273,9 @@
 
           if (flottant && flottantTexte) {
             if (trajectoryType === "aller-retour") {
-            flottantTexte.textContent = "Aller-Retour : " + tarifFinal.toFixed(2).replace(".", ",") + " € • " + distanceTotale + " km (" + dureeTotale + ")";
+            flottantTexte.textContent = T("Aller-Retour : {p} € • {d} km ({t})", { p: tarifFinal.toFixed(2).replace(".", ","), d: distanceTotale, t: dureeTotale });
             } else {
-            flottantTexte.textContent = "Estimation : " + tarifFinal.toFixed(2).replace(".", ",") + " € • " + distanceKm + " km";
+            flottantTexte.textContent = T("Estimation : {p} € • {d} km", { p: tarifFinal.toFixed(2).replace(".", ","), d: distanceKm });
             }
             flottant.style.setProperty('display', 'flex', 'important');
           }
@@ -1186,7 +1291,7 @@
     }
   </script>
 
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA5J7_7fNdWgVsGRLWRfQZaO6qgCEqq_Y&callback=initMap&libraries=places" async defer></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA5J7_7fNdWgVsGRLWRfQZaO6qgCEqq_Y&callback=initMap&libraries=places&language=fr&region=FR" async defer></script>
 
   <script>
     window.addEventListener("DOMContentLoaded", () => {
@@ -1214,7 +1319,7 @@
       btnInstall.addEventListener("click", async () => {
         const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
         if (isIOS) {
-          alert('Sur iPhone : Safari → Partager (⬆️) → "Sur l’écran d’accueil".');
+          alert(T('Sur iPhone : Safari → Partager (⬆️) → "Sur l’écran d’accueil".'));
           return;
         }
         if (!deferredPrompt) return;
